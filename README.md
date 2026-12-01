@@ -17,6 +17,8 @@ This package allows synchronous and asynchronous transformation of an express re
 
 ## 📦 Installation
 
+Requires Node.js 22.12 or later. The package ships as ESM only. CommonJS projects can still load it with `require()`, which Node.js supports for ESM from 22.12 on.
+
 ### NPM
 
 ```bash
