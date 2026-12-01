@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.0.0](https://github.com/marklai1998/express-response-middleware/compare/v2.3.1...v3.0.0) (2026-12-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* the package is ESM only and requires Node.js >=22.12.0.
+
+### Features
+
+* ship ESM only and require Node.js 22.12+ ([#298](https://github.com/marklai1998/express-response-middleware/issues/298)) ([eef2469](https://github.com/marklai1998/express-response-middleware/commit/eef2469d0490f59affb81efe70d06ca5ac1d5078))
+
 ## [2.3.1](https://github.com/marklai1998/express-response-middleware/compare/v2.3.0...v2.3.1) (2026-11-16)
 
 
